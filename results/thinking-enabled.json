@@ -1,0 +1,1180 @@
+{
+  "summary": {
+    "date": "2026-12-17",
+    "model": "deepseek.chat:deepseek-flash",
+    "thinking": "enabled",
+    "n": 60,
+    "perField": {
+      "category": 1,
+      "priority": 0.9333333333333333,
+      "customer_name": 1,
+      "order_id": 1,
+      "sentiment": 0.8833333333333333,
+      "requested_action": 1
+    },
+    "exactMatch": 0.8166666666666667,
+    "invalidRate": 0,
+    "firstTryInvalidRate": 0,
+    "totalCostUsd": 0.028211100000000003,
+    "costPer1kTicketsUsd": 0.470185,
+    "tokens": {
+      "input": 54545,
+      "output": 19281
+    },
+    "latencyMs": {
+      "p50": 2030,
+      "p95": 5497
+    },
+    "wallClockS": 23
+  },
+  "errors": [
+    {
+      "id": "t19",
+      "field": "sentiment",
+      "expected": "neutral",
+      "got": "positive"
+    },
+    {
+      "id": "t21",
+      "field": "priority",
+      "expected": "high",
+      "got": "medium"
+    },
+    {
+      "id": "t22",
+      "field": "sentiment",
+      "expected": "neutral",
+      "got": "negative"
+    },
+    {
+      "id": "t24",
+      "field": "sentiment",
+      "expected": "neutral",
+      "got": "negative"
+    },
+    {
+      "id": "t27",
+      "field": "sentiment",
+      "expected": "neutral",
+      "got": "negative"
+    },
+    {
+      "id": "t43",
+      "field": "priority",
+      "expected": "medium",
+      "got": "high"
+    },
+    {
+      "id": "t51",
+      "field": "priority",
+      "expected": "high",
+      "got": "urgent"
+    },
+    {
+      "id": "t54",
+      "field": "sentiment",
+      "expected": "neutral",
+      "got": "negative"
+    },
+    {
+      "id": "t55",
+      "field": "sentiment",
+      "expected": "neutral",
+      "got": "negative"
+    },
+    {
+      "id": "t56",
+      "field": "priority",
+      "expected": "low",
+      "got": "medium"
+    },
+    {
+      "id": "t57",
+      "field": "sentiment",
+      "expected": "neutral",
+      "got": "negative"
+    }
+  ],
+  "predictions": [
+    {
+      "id": "t01",
+      "latencyMs": 5012,
+      "ok": true,
+      "ticket": {
+        "category": "delivery",
+        "priority": "high",
+        "customer_name": "Mariana Costa",
+        "order_id": "#48213",
+        "sentiment": "negative",
+        "requested_action": "status_update",
+        "summary": "Cliente relata atraso do pedido #48213, com rastreio parado em Cajamar há uma semana, e pede verificação para receber o produto até sábado."
+      },
+      "attempts": 1,
+      "inputTokens": 943,
+      "outputTokens": 214,
+      "costUsd": 0.0005397
+    },
+    {
+      "id": "t02",
+      "latencyMs": 4944,
+      "ok": true,
+      "ticket": {
+        "category": "billing",
+        "priority": "urgent",
+        "customer_name": "Rafael",
+        "order_id": "102938",
+        "sentiment": "negative",
+        "requested_action": "refund",
+        "summary": "Rafael foi cobrado duas vezes no cartão pela mesma compra do pedido 102938, no valor de R$ 349,90 cada, e pede o estorno imediato de uma das cobranças."
+      },
+      "attempts": 1,
+      "inputTokens": 905,
+      "outputTokens": 188,
+      "costUsd": 0.0004971
+    },
+    {
+      "id": "t03",
+      "latencyMs": 5497,
+      "ok": true,
+      "ticket": {
+        "category": "product",
+        "priority": "medium",
+        "customer_name": "Juliana Ferreira",
+        "order_id": "PED-2026-00417",
+        "sentiment": "neutral",
+        "requested_action": "replacement",
+        "summary": "Cliente pede troca do tênis tamanho 40, que ficou apertado, pelo tamanho 41 no pedido PED-2026-00417."
+      },
+      "attempts": 1,
+      "inputTokens": 910,
+      "outputTokens": 190,
+      "costUsd": 0.000501
+    },
+    {
+      "id": "t04",
+      "latencyMs": 4631,
+      "ok": true,
+      "ticket": {
+        "category": "account",
+        "priority": "high",
+        "customer_name": null,
+        "order_id": null,
+        "sentiment": "negative",
+        "requested_action": "restore_access",
+        "summary": "Cliente não consegue entrar na conta após trocar a senha, tentou três vezes e a conta foi bloqueada."
+      },
+      "attempts": 1,
+      "inputTokens": 898,
+      "outputTokens": 147,
+      "costUsd": 0.00044579999999999994
+    },
+    {
+      "id": "t05",
+      "latencyMs": 4544,
+      "ok": true,
+      "ticket": {
+        "category": "other",
+        "priority": "low",
+        "customer_name": "Antônio Pereira",
+        "order_id": null,
+        "sentiment": "positive",
+        "requested_action": "none",
+        "summary": "Cliente agradece e elogia o atendimento da Carla no chat, que resolveu seu problema rapidamente."
+      },
+      "attempts": 1,
+      "inputTokens": 895,
+      "outputTokens": 93,
+      "costUsd": 0.0003801
+    },
+    {
+      "id": "t06",
+      "latencyMs": 5204,
+      "ok": true,
+      "ticket": {
+        "category": "product",
+        "priority": "urgent",
+        "customer_name": "Luciana Prado",
+        "order_id": "#55102",
+        "sentiment": "negative",
+        "requested_action": "refund",
+        "summary": "Produto defeituoso: air fryer do pedido #55102 soltou fumaça e cheiro de queimado na primeira utilização; cliente quer devolução e reembolso."
+      },
+      "attempts": 1,
+      "inputTokens": 927,
+      "outputTokens": 261,
+      "costUsd": 0.0005913
+    },
+    {
+      "id": "t07",
+      "latencyMs": 5008,
+      "ok": true,
+      "ticket": {
+        "category": "billing",
+        "priority": "low",
+        "customer_name": "Bruno Tavares",
+        "order_id": null,
+        "sentiment": "neutral",
+        "requested_action": "information",
+        "summary": "Cliente pergunta se a empresa emite nota fiscal para CNPJ, pois fará uma compra grande em nome da empresa Tavares Contabilidade."
+      },
+      "attempts": 1,
+      "inputTokens": 902,
+      "outputTokens": 223,
+      "costUsd": 0.0005382
+    },
+    {
+      "id": "t08",
+      "latencyMs": 5470,
+      "ok": true,
+      "ticket": {
+        "category": "cancellation",
+        "priority": "medium",
+        "customer_name": "Diego",
+        "order_id": "88231",
+        "sentiment": "neutral",
+        "requested_action": "cancel",
+        "summary": "Cliente comprou duas unidades iguais por engano e quer cancelar uma delas antes do envio."
+      },
+      "attempts": 1,
+      "inputTokens": 895,
+      "outputTokens": 277,
+      "costUsd": 0.0006009
+    },
+    {
+      "id": "t09",
+      "latencyMs": 1680,
+      "ok": true,
+      "ticket": {
+        "category": "delivery",
+        "priority": "urgent",
+        "customer_name": "Fernando Albuquerque",
+        "order_id": "#60018",
+        "sentiment": "negative",
+        "requested_action": "replacement",
+        "summary": "Cliente relata que o pedido #60018 foi entregue com a caixa aberta e sem o carregador do notebook, após três e-mails sem resposta, e ameaça reclamar no Procon e no Reclame Aqui."
+      },
+      "attempts": 1,
+      "inputTokens": 933,
+      "outputTokens": 317,
+      "costUsd": 0.000434508
+    },
+    {
+      "id": "t10",
+      "latencyMs": 1143,
+      "ok": true,
+      "ticket": {
+        "category": "product",
+        "priority": "low",
+        "customer_name": null,
+        "order_id": null,
+        "sentiment": "neutral",
+        "requested_action": "information",
+        "summary": "Cliente pergunta se o fone JBL Tune 520 tem garantia nacional e se acompanha cabo USB-C."
+      },
+      "attempts": 1,
+      "inputTokens": 891,
+      "outputTokens": 154,
+      "costUsd": 0.00026394
+    },
+    {
+      "id": "t11",
+      "latencyMs": 1513,
+      "ok": true,
+      "ticket": {
+        "category": "delivery",
+        "priority": "medium",
+        "customer_name": "Sandra Mello",
+        "order_id": "4471-9",
+        "sentiment": "neutral",
+        "requested_action": "update_data",
+        "summary": "Cliente solicita alteração do endereço de entrega do pedido 4471-9, que ainda não foi enviado."
+      },
+      "attempts": 1,
+      "inputTokens": 927,
+      "outputTokens": 299,
+      "costUsd": 0.000411108
+    },
+    {
+      "id": "t12",
+      "latencyMs": 1679,
+      "ok": true,
+      "ticket": {
+        "category": "cancellation",
+        "priority": "medium",
+        "customer_name": "Patrícia Gomes",
+        "order_id": null,
+        "sentiment": "neutral",
+        "requested_action": "cancel",
+        "summary": "Cliente quer cancelar a assinatura do Clube do Café por não consumir tanto café e pergunta como proceder."
+      },
+      "attempts": 1,
+      "inputTokens": 890,
+      "outputTokens": 191,
+      "costUsd": 0.00030804
+    },
+    {
+      "id": "t13",
+      "latencyMs": 5096,
+      "ok": true,
+      "ticket": {
+        "category": "billing",
+        "priority": "high",
+        "customer_name": "Marcos Vinícius",
+        "order_id": "#73390",
+        "sentiment": "neutral",
+        "requested_action": "status_update",
+        "summary": "Cliente pagou o boleto do pedido #73390 há 4 dias úteis, mas o status segue como 'aguardando pagamento'; envia comprovante e pede confirmação."
+      },
+      "attempts": 1,
+      "inputTokens": 909,
+      "outputTokens": 1033,
+      "costUsd": 0.0012865079999999998
+    },
+    {
+      "id": "t14",
+      "latencyMs": 2580,
+      "ok": true,
+      "ticket": {
+        "category": "delivery",
+        "priority": "high",
+        "customer_name": null,
+        "order_id": "120044",
+        "sentiment": "negative",
+        "requested_action": "replacement",
+        "summary": "Cliente relata que a TV de 55 polegadas do pedido 120044 chegou com a tela trincada e quer substituição, recusando reembolso."
+      },
+      "attempts": 1,
+      "inputTokens": 923,
+      "outputTokens": 490,
+      "costUsd": 0.000639108
+    },
+    {
+      "id": "t15",
+      "latencyMs": 1045,
+      "ok": true,
+      "ticket": {
+        "category": "billing",
+        "priority": "urgent",
+        "customer_name": "Cláudia Ramos",
+        "order_id": null,
+        "sentiment": "negative",
+        "requested_action": "refund",
+        "summary": "Cliente contesta cobrança não reconhecida de R$ 1.299,00 no cartão em nome da loja, suspeita de fraude e pede estorno urgente."
+      },
+      "attempts": 1,
+      "inputTokens": 925,
+      "outputTokens": 144,
+      "costUsd": 0.00022450799999999997
+    },
+    {
+      "id": "t16",
+      "latencyMs": 1307,
+      "ok": true,
+      "ticket": {
+        "category": "account",
+        "priority": "medium",
+        "customer_name": "Henrique Lopes",
+        "order_id": null,
+        "sentiment": "neutral",
+        "requested_action": "update_data",
+        "summary": "Cliente solicita a exclusão de todos os seus dados pessoais da base, conforme a LGPD."
+      },
+      "attempts": 1,
+      "inputTokens": 903,
+      "outputTokens": 190,
+      "costUsd": 0.000273108
+    },
+    {
+      "id": "t17",
+      "latencyMs": 1890,
+      "ok": true,
+      "ticket": {
+        "category": "delivery",
+        "priority": "high",
+        "customer_name": "Tatiane",
+        "order_id": "#39120",
+        "sentiment": "negative",
+        "requested_action": "status_update",
+        "summary": "Cliente relata que o rastreio do pedido #39120 indica entregue, mas ela e ninguém no prédio recebeu, e solicita investigação sobre o paradeiro do pacote."
+      },
+      "attempts": 1,
+      "inputTokens": 911,
+      "outputTokens": 359,
+      "costUsd": 0.000478308
+    },
+    {
+      "id": "t18",
+      "latencyMs": 912,
+      "ok": true,
+      "ticket": {
+        "category": "other",
+        "priority": "low",
+        "customer_name": "Camila",
+        "order_id": null,
+        "sentiment": "positive",
+        "requested_action": "none",
+        "summary": "Cliente elogia a entrega antecipada e a qualidade do vestido, e diz que já indicou a loja para as amigas."
+      },
+      "attempts": 1,
+      "inputTokens": 902,
+      "outputTokens": 103,
+      "costUsd": 0.000168408
+    },
+    {
+      "id": "t19",
+      "latencyMs": 1103,
+      "ok": true,
+      "ticket": {
+        "category": "other",
+        "priority": "low",
+        "customer_name": "Gustavo Rocha",
+        "order_id": null,
+        "sentiment": "positive",
+        "requested_action": "none",
+        "summary": "Cliente sugere que o app ofereça opção de pagamento com PIX parcelado."
+      },
+      "attempts": 1,
+      "inputTokens": 900,
+      "outputTokens": 114,
+      "costUsd": 0.00021863999999999998
+    },
+    {
+      "id": "t20",
+      "latencyMs": 1837,
+      "ok": true,
+      "ticket": {
+        "category": "product",
+        "priority": "high",
+        "customer_name": "Renata Siqueira",
+        "order_id": "99812",
+        "sentiment": "negative",
+        "requested_action": "replacement",
+        "summary": "Cliente relata que a cafeteira do pedido 99812 não liga, mesmo testada em duas tomadas, e solicita troca por uma nova dentro da garantia."
+      },
+      "attempts": 1,
+      "inputTokens": 908,
+      "outputTokens": 200,
+      "costUsd": 0.000286608
+    },
+    {
+      "id": "t21",
+      "latencyMs": 5623,
+      "ok": true,
+      "ticket": {
+        "category": "billing",
+        "priority": "medium",
+        "customer_name": "Paulo Henrique Dias",
+        "order_id": "#81234",
+        "sentiment": "neutral",
+        "requested_action": "information",
+        "summary": "Cliente pede a 2ª via do boleto do pedido #81234 porque o link no site retorna erro 500; o boleto vence amanhã e ele quer recebê-lo por aqui."
+      },
+      "attempts": 1,
+      "inputTokens": 914,
+      "outputTokens": 693,
+      "costUsd": 0.000880008
+    },
+    {
+      "id": "t22",
+      "latencyMs": 2576,
+      "ok": true,
+      "ticket": {
+        "category": "cancellation",
+        "priority": "medium",
+        "customer_name": null,
+        "order_id": "55621",
+        "sentiment": "negative",
+        "requested_action": "cancel",
+        "summary": "Cliente solicita cancelamento imediato do pedido 55621, pois encontrou preço mais barato em outro lugar e o pedido ainda não saiu para entrega."
+      },
+      "attempts": 1,
+      "inputTokens": 884,
+      "outputTokens": 297,
+      "costUsd": 0.00043344
+    },
+    {
+      "id": "t23",
+      "latencyMs": 1188,
+      "ok": true,
+      "ticket": {
+        "category": "product",
+        "priority": "high",
+        "customer_name": "Leonardo Batista",
+        "order_id": "PED-2026-01992",
+        "sentiment": "negative",
+        "requested_action": "replacement",
+        "summary": "Cliente recebeu um mouse sem fio no lugar do teclado mecânico do pedido PED-2026-01992 e pede o envio do item correto, pois usa o teclado para trabalhar."
+      },
+      "attempts": 1,
+      "inputTokens": 907,
+      "outputTokens": 167,
+      "costUsd": 0.000246708
+    },
+    {
+      "id": "t24",
+      "latencyMs": 1310,
+      "ok": true,
+      "ticket": {
+        "category": "billing",
+        "priority": "high",
+        "customer_name": "Eduardo Martins",
+        "order_id": "#70011",
+        "sentiment": "negative",
+        "requested_action": "status_update",
+        "summary": "Cliente devolveu o produto do pedido #70011 há 20 dias e ainda não recebeu o reembolso; quer saber quando será creditado."
+      },
+      "attempts": 1,
+      "inputTokens": 921,
+      "outputTokens": 208,
+      "costUsd": 0.000300108
+    },
+    {
+      "id": "t25",
+      "latencyMs": 2864,
+      "ok": true,
+      "ticket": {
+        "category": "billing",
+        "priority": "high",
+        "customer_name": "Aline Freitas",
+        "order_id": "#66510",
+        "sentiment": "negative",
+        "requested_action": "refund",
+        "summary": "Cliente foi cobrada R$ 89,00 de frete para Belo Horizonte, apesar de o site informar frete grátis acima de R$ 199; pedido #66510 totalizou R$ 245 e ela quer a diferença de volta."
+      },
+      "attempts": 1,
+      "inputTokens": 935,
+      "outputTokens": 607,
+      "costUsd": 0.0007831079999999999
+    },
+    {
+      "id": "t26",
+      "latencyMs": 1440,
+      "ok": true,
+      "ticket": {
+        "category": "delivery",
+        "priority": "low",
+        "customer_name": null,
+        "order_id": null,
+        "sentiment": "neutral",
+        "requested_action": "information",
+        "summary": "Cliente pergunta se há entrega em Fernando de Noronha e qual é o prazo médio."
+      },
+      "attempts": 1,
+      "inputTokens": 879,
+      "outputTokens": 156,
+      "costUsd": 0.00026274
+    },
+    {
+      "id": "t27",
+      "latencyMs": 6322,
+      "ok": true,
+      "ticket": {
+        "category": "account",
+        "priority": "medium",
+        "customer_name": "Roberto Nunes",
+        "order_id": null,
+        "sentiment": "negative",
+        "requested_action": "update_data",
+        "summary": "Cliente quer trocar o e-mail da conta, mas o sistema exige código enviado ao e-mail antigo, ao qual não tem mais acesso."
+      },
+      "attempts": 1,
+      "inputTokens": 906,
+      "outputTokens": 821,
+      "costUsd": 0.0010312079999999998
+    },
+    {
+      "id": "t28",
+      "latencyMs": 4030,
+      "ok": true,
+      "ticket": {
+        "category": "billing",
+        "priority": "urgent",
+        "customer_name": "Vanessa Lima",
+        "order_id": "230117",
+        "sentiment": "negative",
+        "requested_action": "refund",
+        "summary": "Cliente relata que compra no cartão em 10x (pedido 230117) foi cobrada à vista, estourando o limite, e exige correção hoje sob ameaça de contestação bancária."
+      },
+      "attempts": 1,
+      "inputTokens": 928,
+      "outputTokens": 678,
+      "costUsd": 0.000866208
+    },
+    {
+      "id": "t29",
+      "latencyMs": 1430,
+      "ok": true,
+      "ticket": {
+        "category": "delivery",
+        "priority": "medium",
+        "customer_name": "Beatriz Andrade",
+        "order_id": "#45502",
+        "sentiment": "neutral",
+        "requested_action": "status_update",
+        "summary": "Beatriz Andrade solicita atualização do status do pedido #45502, que está em separação há 3 dias."
+      },
+      "attempts": 1,
+      "inputTokens": 899,
+      "outputTokens": 208,
+      "costUsd": 0.00033114
+    },
+    {
+      "id": "t30",
+      "latencyMs": 3161,
+      "ok": true,
+      "ticket": {
+        "category": "billing",
+        "priority": "medium",
+        "customer_name": "Thiago",
+        "order_id": "77120",
+        "sentiment": "negative",
+        "requested_action": "status_update",
+        "summary": "Thiago reclama de atendimento péssimo no chat e quer saber se o reembolso do pedido 77120 foi processado."
+      },
+      "attempts": 1,
+      "inputTokens": 910,
+      "outputTokens": 452,
+      "costUsd": 0.0005896079999999999
+    },
+    {
+      "id": "t31",
+      "latencyMs": 1907,
+      "ok": true,
+      "ticket": {
+        "category": "billing",
+        "priority": "medium",
+        "customer_name": "Alexandre Souza",
+        "order_id": "#91003",
+        "sentiment": "neutral",
+        "requested_action": "update_data",
+        "summary": "Cliente solicita correção da nota fiscal do pedido #91003, pois o CPF foi emitido com final incorreto (21 em vez de 12)."
+      },
+      "attempts": 1,
+      "inputTokens": 908,
+      "outputTokens": 303,
+      "costUsd": 0.00041020799999999996
+    },
+    {
+      "id": "t32",
+      "latencyMs": 2279,
+      "ok": true,
+      "ticket": {
+        "category": "product",
+        "priority": "urgent",
+        "customer_name": "Maria Aparecida Silva",
+        "order_id": "34561",
+        "sentiment": "negative",
+        "requested_action": "replacement",
+        "summary": "Cliente relata que a panela de pressão do pedido 34561 chegou com a válvula de segurança solta, teme risco de uso e solicita troca."
+      },
+      "attempts": 1,
+      "inputTokens": 912,
+      "outputTokens": 289,
+      "costUsd": 0.000394608
+    },
+    {
+      "id": "t33",
+      "latencyMs": 1999,
+      "ok": true,
+      "ticket": {
+        "category": "delivery",
+        "priority": "high",
+        "customer_name": null,
+        "order_id": "128890",
+        "sentiment": "negative",
+        "requested_action": "status_update",
+        "summary": "Cliente reclama que o pedido 128890 saiu para entrega há 15 dias, não chegou e o rastreio não atualiza."
+      },
+      "attempts": 1,
+      "inputTokens": 895,
+      "outputTokens": 226,
+      "costUsd": 0.00035153999999999996
+    },
+    {
+      "id": "t34",
+      "latencyMs": 1769,
+      "ok": true,
+      "ticket": {
+        "category": "cancellation",
+        "priority": "medium",
+        "customer_name": "Felipe Araújo",
+        "order_id": null,
+        "sentiment": "neutral",
+        "requested_action": "cancel",
+        "summary": "Cliente assinou o plano anual por engano ontem e pede cancelamento para assinar o plano mensal."
+      },
+      "attempts": 1,
+      "inputTokens": 907,
+      "outputTokens": 147,
+      "costUsd": 0.000222708
+    },
+    {
+      "id": "t35",
+      "latencyMs": 2204,
+      "ok": true,
+      "ticket": {
+        "category": "other",
+        "priority": "low",
+        "customer_name": null,
+        "order_id": null,
+        "sentiment": "neutral",
+        "requested_action": "information",
+        "summary": "Cliente pergunta se há loja física em Curitiba para ver o sofá pessoalmente antes de comprar."
+      },
+      "attempts": 1,
+      "inputTokens": 885,
+      "outputTokens": 405,
+      "costUsd": 0.0005633400000000001
+    },
+    {
+      "id": "t36",
+      "latencyMs": 1660,
+      "ok": true,
+      "ticket": {
+        "category": "account",
+        "priority": "high",
+        "customer_name": "Natália Ribeiro",
+        "order_id": null,
+        "sentiment": "negative",
+        "requested_action": "restore_access",
+        "summary": "Cliente esqueceu a senha e o e-mail de recuperação não chega (nem no spam) após 5 tentativas; precisa recuperar o acesso para acompanhar um pedido em andamento."
+      },
+      "attempts": 1,
+      "inputTokens": 904,
+      "outputTokens": 161,
+      "costUsd": 0.00023860800000000002
+    },
+    {
+      "id": "t37",
+      "latencyMs": 1421,
+      "ok": true,
+      "ticket": {
+        "category": "product",
+        "priority": "low",
+        "customer_name": "Elaine",
+        "order_id": "#50993",
+        "sentiment": "positive",
+        "requested_action": "information",
+        "summary": "Cliente recebeu o pedido #50993 bem embalado e pergunta se há manual em português, pois veio em inglês."
+      },
+      "attempts": 1,
+      "inputTokens": 903,
+      "outputTokens": 191,
+      "costUsd": 0.000274308
+    },
+    {
+      "id": "t38",
+      "latencyMs": 1802,
+      "ok": true,
+      "ticket": {
+        "category": "billing",
+        "priority": "high",
+        "customer_name": "Ricardo Moura",
+        "order_id": "300112",
+        "sentiment": "negative",
+        "requested_action": "refund",
+        "summary": "Cliente pagou R$ 512,40 via PIX para o pedido 300112, que foi cancelado automaticamente por suposta expiração do pagamento, e pede reembolso."
+      },
+      "attempts": 1,
+      "inputTokens": 916,
+      "outputTokens": 304,
+      "costUsd": 0.000413808
+    },
+    {
+      "id": "t39",
+      "latencyMs": 2030,
+      "ok": true,
+      "ticket": {
+        "category": "delivery",
+        "priority": "medium",
+        "customer_name": "Marcelo",
+        "order_id": "PED-2026-03310",
+        "sentiment": "neutral",
+        "requested_action": "status_update",
+        "summary": "Marcelo, da Tech Soluções, solicita confirmação do prazo de entrega do pedido corporativo PED-2026-03310, com 30 monitores, necessário até o dia 20 para uma inauguração."
+      },
+      "attempts": 1,
+      "inputTokens": 919,
+      "outputTokens": 387,
+      "costUsd": 0.000514308
+    },
+    {
+      "id": "t40",
+      "latencyMs": 2164,
+      "ok": true,
+      "ticket": {
+        "category": "product",
+        "priority": "high",
+        "customer_name": "Carlos Eduardo Pinto",
+        "order_id": "410022",
+        "sentiment": "negative",
+        "requested_action": "replacement",
+        "summary": "Cliente relata geladeira do pedido 410022 com barulho alto no motor após nivelamento e 24h e solicita assistência técnica."
+      },
+      "attempts": 1,
+      "inputTokens": 915,
+      "outputTokens": 240,
+      "costUsd": 0.00033670799999999996
+    },
+    {
+      "id": "t41",
+      "latencyMs": 1595,
+      "ok": true,
+      "ticket": {
+        "category": "account",
+        "priority": "medium",
+        "customer_name": null,
+        "order_id": null,
+        "sentiment": "negative",
+        "requested_action": "update_data",
+        "summary": "Cliente pede para parar de receber e-mails de promoção após tentar descadastrar três vezes."
+      },
+      "attempts": 1,
+      "inputTokens": 890,
+      "outputTokens": 275,
+      "costUsd": 0.00040884000000000005
+    },
+    {
+      "id": "t42",
+      "latencyMs": 1994,
+      "ok": true,
+      "ticket": {
+        "category": "delivery",
+        "priority": "low",
+        "customer_name": "Jéssica Moreira",
+        "order_id": null,
+        "sentiment": "neutral",
+        "requested_action": "information",
+        "summary": "Jéssica Moreira quer saber quando o pedido será enviado se comprar hoje com boleto, pois precisa receber até a próxima semana."
+      },
+      "attempts": 1,
+      "inputTokens": 904,
+      "outputTokens": 281,
+      "costUsd": 0.000382608
+    },
+    {
+      "id": "t43",
+      "latencyMs": 3391,
+      "ok": true,
+      "ticket": {
+        "category": "product",
+        "priority": "high",
+        "customer_name": "Simone",
+        "order_id": "#87654",
+        "sentiment": "negative",
+        "requested_action": "refund",
+        "summary": "Cliente recebeu produto em cor diferente da anunciada (azul claro em vez de azul marinho) e deseja devolvê-lo."
+      },
+      "attempts": 1,
+      "inputTokens": 898,
+      "outputTokens": 672,
+      "costUsd": 0.00088764
+    },
+    {
+      "id": "t44",
+      "latencyMs": 2245,
+      "ok": true,
+      "ticket": {
+        "category": "billing",
+        "priority": "medium",
+        "customer_name": "José Carlos",
+        "order_id": "501234",
+        "sentiment": "positive",
+        "requested_action": "information",
+        "summary": "Cliente comprou notebook (pedido 501234), produto chegou e foi adorado, mas a nota fiscal não veio na caixa; solicita envio por e-mail."
+      },
+      "attempts": 1,
+      "inputTokens": 910,
+      "outputTokens": 386,
+      "costUsd": 0.0005104080000000001
+    },
+    {
+      "id": "t45",
+      "latencyMs": 2095,
+      "ok": true,
+      "ticket": {
+        "category": "billing",
+        "priority": "high",
+        "customer_name": "Daniela Castro",
+        "order_id": "#62001",
+        "sentiment": "negative",
+        "requested_action": "refund",
+        "summary": "Cliente cancelou o pedido #62001 há 10 dias, recebeu confirmação do cancelamento, mas a cobrança continua na fatura do cartão; pede estorno."
+      },
+      "attempts": 1,
+      "inputTokens": 908,
+      "outputTokens": 458,
+      "costUsd": 0.0005962080000000001
+    },
+    {
+      "id": "t46",
+      "latencyMs": 1097,
+      "ok": true,
+      "ticket": {
+        "category": "account",
+        "priority": "medium",
+        "customer_name": "Fabiana Torres",
+        "order_id": null,
+        "sentiment": "neutral",
+        "requested_action": "update_data",
+        "summary": "Fabiana Torres solicita a troca do telefone cadastrado na conta, do número antigo (11) 98888-1234 para o novo (11) 97777-4321."
+      },
+      "attempts": 1,
+      "inputTokens": 910,
+      "outputTokens": 159,
+      "costUsd": 0.00023800799999999998
+    },
+    {
+      "id": "t47",
+      "latencyMs": 1719,
+      "ok": true,
+      "ticket": {
+        "category": "delivery",
+        "priority": "high",
+        "customer_name": "Igor Santana",
+        "order_id": "145678",
+        "sentiment": "negative",
+        "requested_action": "replacement",
+        "summary": "Cliente informa que o pedido 145678 foi entregue na portaria do prédio vizinho, mas não foi recebido, e solicita o reenvio do fone de R$ 900."
+      },
+      "attempts": 1,
+      "inputTokens": 921,
+      "outputTokens": 235,
+      "costUsd": 0.00033250799999999997
+    },
+    {
+      "id": "t48",
+      "latencyMs": 1165,
+      "ok": true,
+      "ticket": {
+        "category": "other",
+        "priority": "low",
+        "customer_name": "Lucas",
+        "order_id": null,
+        "sentiment": "positive",
+        "requested_action": "none",
+        "summary": "Cliente elogia a promoção da Black Friday e a rapidez da entrega dos quatro itens recebidos em dois dias."
+      },
+      "attempts": 1,
+      "inputTokens": 896,
+      "outputTokens": 101,
+      "costUsd": 0.00020183999999999998
+    },
+    {
+      "id": "t49",
+      "latencyMs": 1431,
+      "ok": true,
+      "ticket": {
+        "category": "product",
+        "priority": "urgent",
+        "customer_name": "Priscila Duarte",
+        "order_id": "#33021",
+        "sentiment": "negative",
+        "requested_action": "refund",
+        "summary": "Cliente relata que o brinquedo do pedido #33021 veio com peças pequenas soltas, representando risco de engasgo, e exige reembolso sob ameaça de denúncia ao Inmetro."
+      },
+      "attempts": 1,
+      "inputTokens": 939,
+      "outputTokens": 211,
+      "costUsd": 0.000309108
+    },
+    {
+      "id": "t50",
+      "latencyMs": 1452,
+      "ok": true,
+      "ticket": {
+        "category": "delivery",
+        "priority": "medium",
+        "customer_name": "Otávio Reis",
+        "order_id": "77001",
+        "sentiment": "neutral",
+        "requested_action": "update_data",
+        "summary": "Cliente pede correção do número do apartamento no endereço de entrega do pedido 77001 (52 em vez de 25) antes do envio."
+      },
+      "attempts": 1,
+      "inputTokens": 906,
+      "outputTokens": 154,
+      "costUsd": 0.000230808
+    },
+    {
+      "id": "t51",
+      "latencyMs": 2770,
+      "ok": true,
+      "ticket": {
+        "category": "billing",
+        "priority": "urgent",
+        "customer_name": "Wagner Teixeira",
+        "order_id": null,
+        "sentiment": "negative",
+        "requested_action": "refund",
+        "summary": "Wagner Teixeira relata nova cobrança da assinatura da revista digital após cancelamento em outubro (protocolo 2026100455) e pede reembolso e fim das cobranças."
+      },
+      "attempts": 1,
+      "inputTokens": 912,
+      "outputTokens": 553,
+      "costUsd": 0.000711408
+    },
+    {
+      "id": "t52",
+      "latencyMs": 2020,
+      "ok": true,
+      "ticket": {
+        "category": "product",
+        "priority": "low",
+        "customer_name": "André",
+        "order_id": "#20419",
+        "sentiment": "neutral",
+        "requested_action": "information",
+        "summary": "Cliente pergunta o prazo para devolução de produtos comprados no site, pois comprou uma jaqueta que talvez não sirva (pedido #20419)."
+      },
+      "attempts": 1,
+      "inputTokens": 900,
+      "outputTokens": 206,
+      "costUsd": 0.00032903999999999995
+    },
+    {
+      "id": "t53",
+      "latencyMs": 2027,
+      "ok": true,
+      "ticket": {
+        "category": "delivery",
+        "priority": "urgent",
+        "customer_name": "Renan Barros",
+        "order_id": "66012",
+        "sentiment": "negative",
+        "requested_action": "status_update",
+        "summary": "Cliente reclama que o pedido 66012 não chegou após 30 dias e ameaça acionar o Reclame Aqui e a Justiça."
+      },
+      "attempts": 1,
+      "inputTokens": 905,
+      "outputTokens": 194,
+      "costUsd": 0.00027850799999999996
+    },
+    {
+      "id": "t54",
+      "latencyMs": 2134,
+      "ok": true,
+      "ticket": {
+        "category": "cancellation",
+        "priority": "medium",
+        "customer_name": "Sílvia",
+        "order_id": "912345",
+        "sentiment": "negative",
+        "requested_action": "cancel",
+        "summary": "Cliente Sílvia solicita cancelamento do pedido 912345 por arrependimento e pergunta se o estorno pode ser feito no cartão."
+      },
+      "attempts": 1,
+      "inputTokens": 908,
+      "outputTokens": 423,
+      "costUsd": 0.0005542079999999999
+    },
+    {
+      "id": "t55",
+      "latencyMs": 2219,
+      "ok": true,
+      "ticket": {
+        "category": "product",
+        "priority": "high",
+        "customer_name": "Bianca Lopes",
+        "order_id": "#10987",
+        "sentiment": "negative",
+        "requested_action": "replacement",
+        "summary": "Cliente recebeu o pedido #10987 com o batom sem tampa, amassado e aparentemente usado, e solicita o envio de apenas um batom novo."
+      },
+      "attempts": 1,
+      "inputTokens": 921,
+      "outputTokens": 209,
+      "costUsd": 0.00030130799999999997
+    },
+    {
+      "id": "t56",
+      "latencyMs": 2345,
+      "ok": true,
+      "ticket": {
+        "category": "delivery",
+        "priority": "medium",
+        "customer_name": "Márcio Fontes",
+        "order_id": "600321",
+        "sentiment": "neutral",
+        "requested_action": "information",
+        "summary": "Cliente solicita agendar a entrega do guarda-roupa do pedido 600321 para um sábado."
+      },
+      "attempts": 1,
+      "inputTokens": 905,
+      "outputTokens": 409,
+      "costUsd": 0.0005365079999999999
+    },
+    {
+      "id": "t57",
+      "latencyMs": 3242,
+      "ok": true,
+      "ticket": {
+        "category": "account",
+        "priority": "high",
+        "customer_name": "Vera Lúcia",
+        "order_id": "#44120",
+        "sentiment": "negative",
+        "requested_action": "information",
+        "summary": "Cliente recebeu ligação de suposto funcionário pedindo código SMS para confirmar a entrega do pedido #44120; não repassou o código e pergunta se é golpe."
+      },
+      "attempts": 1,
+      "inputTokens": 914,
+      "outputTokens": 626,
+      "costUsd": 0.0007996079999999999
+    },
+    {
+      "id": "t58",
+      "latencyMs": 2628,
+      "ok": true,
+      "ticket": {
+        "category": "product",
+        "priority": "low",
+        "customer_name": "Murilo",
+        "order_id": "70777",
+        "sentiment": "positive",
+        "requested_action": "information",
+        "summary": "Cliente recebeu o pedido 70777 correto, mas com uma unidade extra (3 em vez de 2), e pergunta como devolver o item excedente."
+      },
+      "attempts": 1,
+      "inputTokens": 908,
+      "outputTokens": 491,
+      "costUsd": 0.000635808
+    },
+    {
+      "id": "t59",
+      "latencyMs": 1563,
+      "ok": true,
+      "ticket": {
+        "category": "product",
+        "priority": "high",
+        "customer_name": "Roberta",
+        "order_id": "#31415",
+        "sentiment": "negative",
+        "requested_action": "refund",
+        "summary": "Cliente relata que a garrafa térmica do pedido #31415 veio com a tampa vazando pela segunda vez e pede reembolso."
+      },
+      "attempts": 1,
+      "inputTokens": 914,
+      "outputTokens": 294,
+      "costUsd": 0.000401208
+    },
+    {
+      "id": "t60",
+      "latencyMs": 4849,
+      "ok": true,
+      "ticket": {
+        "category": "delivery",
+        "priority": "urgent",
+        "customer_name": "Jorge Almeida",
+        "order_id": "802211",
+        "sentiment": "negative",
+        "requested_action": "refund",
+        "summary": "Advogado do cliente cobra resposta em 48h sobre o pedido 802211, não entregue, e o reembolso solicitado em 05/11, sob ameaça de medidas judiciais."
+      },
+      "attempts": 1,
+      "inputTokens": 932,
+      "outputTokens": 817,
+      "costUsd": 0.001034208
+    }
+  ]
+}
